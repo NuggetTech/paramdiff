@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paramdiff"
+version = "0.1.0"
+description = "High-signal parameter discovery and reflection triage for web pentesting (BSCP-style)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "NuggetTech"}]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+paramdiff = "paramdiff.cli:main"
+
+[tool.setuptools]
+packages = ["paramdiff"]
